@@ -1,136 +1,136 @@
 *The following is the first list of words we have exstracted for the openETCS glossary.*
 
 
-|LemmaLabel|Abbreviation|LemmaLang|DefinitionText|source|
-|defaultLemmaLabel|defaultLemmaLang|defaultDefinitionText|source|
-|administrator ||en|||
-|hardware ||en|||
-|rolling stock ||en|||
-|simulator ||en|||
-|software ||en|||
-|Subset ||en|||
-|advancing ||en|||
-|application ||en|||
-|approval ||en|||
-|automatic code generation ||en|||
-|automatic train protection system ||en|||
-|avionic ||en|||
-|bug management ||en|||
-|certification ||en|||
-|chief information officer ||en|||
-|communication ||en|||
-|communication-based train protection ||en|||
-|company ||en|||
-|conformity ||en|||
-|consistency ||en|||
-|control device ||en|||
-|customer ||en|||
-|damage ||en|||
-|design ||en|||
-|diesel multiple unit ||en|||
-|domain ||en|||
-|domain specific modelling language ||en|||
-|ecosystem ||en|||
-|electric multiple unit ||en|||
-|embedded control system ||en|||
-||end-user ||en|||
-|equipment ||en|||
-|error ||en|||
-|expert ||en|||
-|failure ||en|||
-|fault ||en|||
-|fault management ||en|||
-|formal specification ||en|||
-|function ||en|||
-|functional specification ||en|||
-|hazard ||en|||
-|high-speed line ||en|||
-|homologation ||en|||
-|implementer ||en|||
-|improvement, optimisation ||en|||
-|infrastructure ||en|||
-|infrastructure manager ||en|||
-|intelligent transportation system ||en|||
-|interoperability ||en|||
-|Language for ETCS ||en|||
-|leverage ||en|||
-|license ||en|||
-|man-machine interface ||en|||
-|management structure ||en|||
-|management system ||en|||
-|mistake ||en|||
-|model-based development ||en|||
-|model-checking ||en|||
-|modelling tool ||en|||
-|monitoring ||en|||
-|multiple unit ||en|||
-|observable validation ||en|||
-|on-board unit ||en|||
-|open source software ||en|||
-|open-source license ||en|||
-|open-source tool ||en|||
-|operating system ||en|||
-|plan of dissemination and exploitation ||en|||
-|platform ||en|||
-|principle ||en|||
-|product ||en|||
-|programme ||en|||
-|progress ||en|||
-|project management ||en|||
-|quality ||en|||
-|quality assurance ||en|||
-|Radio Block Centre ||en|||
-|rail vehicle ||en|||
-|railway control ||en|||
-|railway infrastructure operator ||en|||
-|railway support industry ||en|||
-|railway system ||en|||
-|railway undertaking ||en|||
-|real-time ||en|||
-|remote access ||en|||
-|requirement ||en|||
-|requirements traceability ||en|||
-|reuse ||en|||
-|risk ||en|||
-|runtime ||en|||
-|safety ||en|||
-|safety case ||en|||
-|safety critical ||en|||
-|safety integrity ||en|||
-|safety process ||en|||
-|safety regulatory authority ||en|||
-|safety requirement ||en|||
-|safety-related software ||en|||
-|semi-formal ||en|||
-|sequence ||en|||
-|signalling system ||en|||
-|software baseline ||en|||
-|software bug ||en|||
-|software deployment ||en|||
-|software development ||en|||
-|software life-cycle ||en|||
-|software maintainability ||en|||
-|software maintenance ||en|||
-|software requirement ||en|||
-|software safety integrity level ||en|||
-|source code ||en|||
-|specification ||en|||
-|standard ||en|||
-|subsystem ||en|||
-|supplier ||en|||
-|system ||en|||
-|system safety integrity level ||en|||
-|test automatisation ||en|||
-|tool ||en|||
-|train protection system ||en|||
-|unit ||en|||
-|usability ||en|||
-|utilisation ||en|||
-|validation ||en|||
-|vital ||en|||
-|European railway agency ||en|||
-|European rail traffic management system|ERTMS|en|||
-|European Train Control System |ETCS|en|||
+|LemmaLabel|Abbreviation|LemmaLang|DefinitionText|source
+|administrator ||en||
+|advancing ||en||
+|application ||en||
+|approval ||en||
+|automatic code generation ||en||
+|automatic train protection system ||en||
+|avionic ||en||
+|bug management ||en||
+|certification ||en||
+|chief information officer ||en||
+|communication ||en||
+|communication-based train protection ||en||
+|company ||en||
+|conformity ||en||
+|consistency ||en||
+|control device ||en||
+|customer ||en||
+|damage ||en||
+|design ||en||
+|diesel multiple unit ||en||
+|domain ||en||
+|domain specific modelling language ||en||
+|ecosystem ||en||
+|electric multiple unit ||en||
+|embedded control system ||en||
+|end-user ||en||
+|equipment ||en||
+|error ||en||
+|European rail traffic management system|ERTMS |en||
+|European railway agency |ERA|en||
+|European Train Control System|ETCS|en||
+|expert ||en||
+|failure ||en||
+|fault ||en||
+|fault management ||en||
+|formal specification ||en||
+|function ||en||
+|functional specification ||en||
+|hardware ||en||
+|hazard ||en||
+|high-speed line ||en||
+|homologation ||en||
+|implementer ||en||
+|improvement, optimisation ||en||
+|infrastructure ||en||
+|infrastructure manager ||en||
+|intelligent transportation system ||en||
+|interoperability ||en||
+|Language for ETCS ||en||
+|leverage ||en||
+|license ||en||
+|management structure ||en||
+|management system ||en||
+|man-machine interface ||en||
+|mistake ||en||
+|model-based development ||en||
+|model-checking ||en||
+|modelling tool ||en||
+|monitoring ||en||
+|multiple unit ||en||
+|observable validation ||en||
+|on-board unit ||en||
+|open source software ||en||
+|open-source license ||en||
+|open-source tool ||en||
+|operating system ||en||
+|plan of dissemination and exploitation ||en||
+|platform ||en||
+|principle ||en||
+|product ||en||
+|programme ||en||
+|progress ||en||
+|project management ||en||
+|quality ||en||
+|quality assurance ||en||
+|Radio Block Centre ||en||
+|rail vehicle ||en||
+|railway control ||en||
+|railway infrastructure operator ||en||
+|railway support industry ||en||
+|railway system ||en||
+|railway undertaking ||en||
+|real-time ||en||
+|remote access ||en||
+|requirement ||en||
+|requirements traceability ||en||
+|reuse ||en||
+|risk ||en||
+|rolling stock ||en||
+|runtime ||en||
+|safety ||en||
+|safety case ||en||
+|safety critical ||en||
+|safety integrity ||en||
+|safety process ||en||
+|safety regulatory authority ||en||
+|safety requirement ||en||
+|safety-related software ||en||
+|semi-formal ||en||
+|sequence ||en||
+|signalling system ||en||
+|simulator ||en||
+|software ||en||
+|software baseline ||en||
+|software bug ||en||
+|software deployment ||en||
+|software development ||en||
+|software life-cycle ||en||
+|software maintainability ||en||
+|software maintenance ||en||
+|software requirement ||en||
+|software safety integrity level ||en||
+|source code ||en||
+|specification ||en||
+|standard ||en||
+|Subset ||en||
+|subsystem ||en||
+|supplier ||en||
+|system ||en||
+|system safety integrity level ||en||
+|test automatisation ||en||
+|tool ||en||
+|train protection system ||en||
+|unit ||en||
+|usability ||en||
+|utilisation ||en||
+|validation ||en||
+|vital ||en||
+
 
 
 
