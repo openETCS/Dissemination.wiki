@@ -1,5 +1,4 @@
 *The following is the first list of words we have exstracted for the openETCS glossary.*
-
 |LemmaLabel|Abbreviation|LemmaLang|DefinitionText|source|
 |administrator||en|The chief officer of the Federal Railroad Administration. That person has the authority to issue safety regulations and other emergency directives.|Glossary: GENERAL RAILWAY DEFINITIONS AND COMMON RAILWAY TERMS 2003|
 |advancing||en|device attached to the support unit for moving the support forwards|DIN-TERM|
@@ -82,14 +81,14 @@
 |railway infrastructure operator||en|Any public or private undertaking licensed in accordance with the European Communities (Licensing of Railway Undertakings) Regulations 2003 (S.I. No. 537 of 2003) or otherwise by law, the principal activity of which is to provide services for the transport of goods or passengers or both by rail, and any other public or private undertaking, the activity of which is to provide transport of goods or passengers or both by rail, on the basis that the undertaking must ensure traction including an undertaking which provides traction only.|Glossary of railway terminology- selection-EN-FR-DE, page 263|
 |railway support industry||en|Generic term denoting supplier(s) of complete railway systems, their sub-systems or component parts|DIN EN 50126 (VDE 0831-126), 2001|
 |railway system||en|The totality of the subsystems for structural and operational areas, as defined in Directives 96/48/EC and 2001/16/EC, as well as the management and operation of the system as a whole.|Glossary of railway terminology- selection-EN-FR-DE, page 263|
-|railway undertaking||en|"Any public or private undertaking licensed according to applicable Community legislation, the principal business of which is to provide services for the transport of goods and/or passengers by rail with a requirement that the undertaking must ensure traction| this also includes undertakings which provide traction only."|Glossary of railway terminology- selection-EN-FR-DE, page 264|
+|railway undertaking||en|Any public or private undertaking licensed according to applicable Community legislation, the principal business of which is to provide services for the transport of goods and/or passengers by rail with a requirement that the undertaking must ensure traction; this also includes undertakings which provide traction only.|Glossary of railway terminology- selection-EN-FR-DE, page 264|
 |real-time||en|The ability to exchange or process information on specified events (such as arrival at a station, passing a station or departure from a station) on the trains journey as they occur.|Glossary of railway terminology- selection-EN-FR-DE, page 272|
 |remote access||en|communication from outside the receiving unit, through a data link that gives the possibility to control/influence the deposit sequence of a distributed system|DIN-TERM|
 |requirement||en|need or exceptation that is stated, generally implied or obligatory|ISO 9000: 2000, page 19|
 |requirements traceability||en|objective of requirements traceability is to ensure that all requirements can be shown to have been properly met|DIN EN 50128 (VDE 0831-128), 2001|
-|reuse||en|"Shall mean any operation by which packaging, which has been conceived and designed to accomplish within its life cycle a minimum number of trips or rotations, is refilled or used for the same purpose for which it was conceived, with or without the support of auxiliary products present on the market enabling the packaging to be refilled| such reused packaging will become packaging waste when no longer subject to reuse."|DIN-TERM|
+|reuse||en|Shall mean any operation by which packaging, which has been conceived and designed to accomplish within its life cycle a minimum number of trips or rotations, is refilled or used for the same purpose for which it was conceived, with or without the support of auxiliary products present on the market enabling the packaging to be refilled; such reused packaging will become packaging waste when no longer subject to reuse.|DIN-TERM|
 |risk||en|combination of the frequency, or probability, and the consequence of a specified hazardous event|DIN EN 50128 (VDE 0831-128), 2001|
-|rolling stock||en|"A railroad vehicle that is not a locomotive| 'railroad car'. (US) Any railroad car and/or locomotive."|Rail Glossary|
+|rolling stock||en|A railroad vehicle that is not a locomotive; 'railroad car'. (US) Any railroad car and/or locomotive.|Rail Glossary|
 |runtime||en|the time taken by an electric actuator to move from one defined position to another|DIN-TERM|
 |safety||en|freedom from unacceptable levels of risk|DIN EN 50128 (VDE 0831-128), 2001|
 |safety case||en|the documented demonstration that the product complies with the specified safety requirements|DIN EN 50129 (VDE 0831-129), 2003|
@@ -105,7 +104,7 @@
 |simulator||en|A debugging tool that runs on the host and pretends to be the target processor. A simulator can be used to test pieces of the embedded software before the embedded hardware is available. Unfortunately, attempts to simulate interactions with complex peripherals are often more trouble than they are worth.|Embedded System Terminology: embedded terminology|
 |software||en|intellectual creation comprising the programs, procedures, rules and any associated documentation pertaining to the operation of a system|DIN EN 50128 (VDE 0831-128), 2001|
 |software baseline||en|released version of one or more work products, hardware or software items or elements configurations which is under configuration management and used as a basis for further development through change management process.|Cesar Global Glossary|
-|software bug||en|condition of a software item that may prevent it from performing as required|"DIN EN 13306: Instandhaltung - Begriffe der Instandhaltung| Dreisprachige Fassung EN 13306: 2010."|
+|software bug||en|condition of a software item that may prevent it from performing as required|DIN EN 13306: Instandhaltung - Begriffe der Instandhaltung; Dreisprachige Fassung EN 13306: 2010.|
 |software deployment||en|transferring, installing and activating a deliverable software baseline that has already been released and assessed|DIN-TERM|
 |software development||en|a set of activities that result in software products. Software development may include new development, modifications, reuse, reengineering, maintenance, or any other activities that result in software products.|Cesar Global Glossary|
 |software life-cycle||en|activities occurring during a period of time that starts when software is conceived and ends when the software is no longer available for use. The software lifecycle typically includes a requirements phase, development phase, test phase, integration phase, installation phase and a maintenance phase|DIN EN 50128 (VDE 0831-128), 2001|
@@ -115,7 +114,7 @@
 |software safety integrity level||en|classification number which determines the techniques and measures that have to be applied in order to reduce residual software faults to an appropriate level|DIN EN 50128 (VDE 0831-128), 2001|
 |source code||en|In computer science, source text (or source code) refers to the text of a computer programme written in a programming language that humans can read.|MELANI Glossary|
 |specification||en|document stating requirements|ISO 9000: 2000, page 29|
-|standard||en|"A standard approved by the European Committee for Standardization (CEN) or by the European Committee for Electrotechnical Standardization (Cenelec as a European Standard (EN) or Harmonization Document (HD)| according to the common rules of those organizations, or by the European Telecommunications Standards Institute (ETSI) according to its own rules as a European Telecommunications Standard (ETS)"|Glossary of railway terminology- selection-EN-FR-DE, page 98|
+|standard||en|A standard approved by the European Committee for Standardization (CEN) or by the European Committee for Electrotechnical Standardization (Cenelec as a European Standard (EN) or Harmonization Document (HD); according to the common rules of those organizations, or by the European Telecommunications Standards Institute (ETSI) according to its own rules as a European Telecommunications Standard (ETS)|Glossary of railway terminology- selection-EN-FR-DE, page 98|
 |Subset||en|set the elements of which all belong to a given set|DIN-TERM|
 |subsystem||en|Combination of equipment, units and assemblies etc. that performs an operational function and that is a major subdivision of the system.|European Rail Traffic Management System - ERTMS Glossary. English - French - German, page 54, 2012|
 |supplier||en|organization or person that provides a product |ISO 9000: 2000, page 23|
@@ -129,6 +128,8 @@
 |utilisation||en|the name given to emanation in the construction environment|DIN-TERM|
 |validation||en|activity of demonstration, by analysis and test, that the product meets, in all respects, its specified requirements|DIN EN 50128 (VDE 0831-128), 2001|
 |vital||en|A description applied to equipment whose correct operation is essential to the integrity of the signalling system. Most vital equipment is designed to fail-safe principles - a wrong side failure of vital equipment could directly endanger rail traffic.|ADTRANZ * ALCATEL * ALSTOM * ANSALDO SIGNAL * INVENSYS RAIL * SIEMENS page 21|
+
+
 
 
 
