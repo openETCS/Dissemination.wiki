@@ -65,7 +65,7 @@
 |open source software||en|Open source is a range of licences for software whose source code is publically available. Further developments are encouraged by the licence.|MELANI Glossary|
 |open-source license||en|||
 |open-source tool||en|||
-|operating system||en|A piece of software that makes multitasking possible. An operating system typically consists of a set of system calls and a periodic clock tick ISR. The operating system is responsible for deciding which task should be using the processor at any given time and for controlling access to shared resources. See also real-time operating system, multitasking.|Embedded System Terminology: embedded terminology|
+|operating system|OS|en|A piece of software that makes multitasking possible. An operating system typically consists of a set of system calls and a periodic clock tick ISR. The operating system is responsible for deciding which task should be using the processor at any given time and for controlling access to shared resources. See also real-time operating system, multitasking.|Embedded System Terminology: embedded terminology|
 |plan of dissemination and exploitation||en|||
 |platform||en|a set of sub-systems and interfaces that form a common structure from which a set derivative products can be efficiently developed and produced.|Cesar Global Glossary|
 |principle||en|essential rule, goal or attitude|DIN-TERM|
