@@ -5,6 +5,8 @@ The openETCS glossary process is designed to collect all important terms used in
 The glossary project can be separated in project inputs, glossary process artifacts and glossary outputs.
 Inputs can be suggested by every project member. 
 
+![Overall Glosary Process](https://github.com/openETCS/Dissemination/raw/master/wiki_images/Glossary_instructions/bld_2012-06-13_Process-Glossary_1-0_jw.png)
+
 ###Project Inputs
 
 The can range from a single term, which has to be defined, over definitions for open Terms to a complete terminology part including terms, definitions and their relations. Inputs shall be done via the issue tracker to allow comments and to assign tasks in the following way:
@@ -13,93 +15,94 @@ The can range from a single term, which has to be defined, over definitions for 
 
 A)  Term Proposals
 
-   1.  Go to the openETCS/Dissemination repository
-   2.  Open the Issues tab
-   3.  Create a new Issue
-   4.  Add the label Glossary
-   5.  Use the title „Term Proposal“ Term
+   1.  Go to the **openETCS/Dissemination** repository
+   2.  Open the **Issues** tab
+   3.  Create a **New Issue**
+   4.  Add the label **Glossary**
+   5.  Use the title **Term Proposal** _Term_
    6.  Use the following template for your Term proposal as a comment
 
-        Term: 
-        Proposed Definition (if existing):
-        Indication of Source:
-        Related Terms:
-        Additional Comment:
+*         Term: 
+*         Proposed Definition (if existing):
+*         Indication of Source:
+*         Related Terms:
+*         Additional Comment:
 
-   7.  Assigned the issue to: yurdakul
+   7.  Assigned the issue to: **yurdakul**
    8.  Submit Issue
 
 B) Definition Proposals
 
-  1.	Go to the openETCS/Dissemination repository
-  2.	Open the Issues tab
-  3.	Create a new Issue
-  4.	Add the label Glossary
-  5.	Use the title „Definition Proposal“ for Term
+  1.	Go to the **openETCS/Dissemination** repository
+  2.	Open the **Issues** tab
+  3.	Create a **New Issue**
+  4.	Add the label **Glossary**
+  5.	Use the title **Definition Proposal** for _Term_
   6.	Use the following template for your Definition proposal as a comment
 
-        Term: 
-        Proposed Definition:
-        Indication of Source (for the definition):
-        Related Terms:
-        Additional Comment:
+*         Term: 
+*         Proposed Definition:
+*         Indication of Source (for the definition):
+*         Related Terms:
+*         Additional Comment:
 
-  7.   Assigned the issue to: yurdakul
+  7.   Assigned the issue to: **yurdakul**
   8.   Submit Issue
 
 C)  Change Proposals for Terms or Definitions
 
-  1.  Go to the openETCS/Dissemination repository
-  2.  Open the Issues tab
-  3.  Create a new Issue
-  4.  Add the label Glossary
-  5.  Use the title „Change Proposal“ for Term
+  1.  Go to the **openETCS/Dissemination** repository
+  2.  Open the **Issues** tab
+  3.  Create a **New Issue**
+  4.  Add the label **Glossary**
+  5.  Use the title **Change Proposal **for _Term_ 
   6.  Use the following template for your Change proposal as a comment 
 
-Term: 
-      Changed object (e.g.denomination, definition, source):
-      Original object (e.g. definition):
-      Proposed object (e.g. definition):
-      Indication of Source:
-      Related terms:
-      Reason:
-      Additional Comment:
+*       Term:
+*       Changed object (e.g.denomination, definition, source):
+*       Original object (e.g. definition):
+*       Proposed object (e.g. definition):
+*       Indication of Source:
+*       Related terms:
+*       Reason:
+*       Additional Comment:
 
-  7.  Assigned the issue to: yurdakul
+  7.  Assigned the issue to: **yurdakul**
   8.  Submit Issue
 
+The following pictures show where the buttons and fields for each step are found in github:
 
-2. After installation you find a Zotero icon in your status bar:
-![01](https://github.com/openETCS/Dissemination/raw/master/wiki_images/zotero_instructions/01.png)
-<br/>
-You can now **use Zotero locally** to manage publications and references. The tool can extract references from many web pages automatically.<br/><br/>
-![02](https://github.com/openETCS/Dissemination/raw/master/wiki_images/zotero_instructions/02.png)
+**Old Github Design**
 
-3. To access the **openETCS groups** used to manage publications and references you need to create an account at zotero.org. If you do not already have one, please [register there](https://www.zotero.org/user/register/).
+![Old Github Design](https://github.com/openETCS/Dissemination/raw/master/wiki_images/Glossary_instructions/bld_2013-06-18_Create-Issue-Old-Design_1-0_jw.png)
 
-4. Login to your account on [zotero.org](https://www.zotero.org/user/login/), then request to join our three groups (use the links below):
-    * [**openETCS Publications**](https://www.zotero.org/groups/openetcs_publications): Library is readable by the public. You should add any of **your publications (conference and journal papers as well as talks) related to openETCS** to this group. Do not forget to also add a link to a webpage where your publication is accessible/can be purchased.
-    * [**openETCS External References**](https://www.zotero.org/groups/openetcs_external_references): This library is for publications whose authors are not a member of the openETCS consortium but are of relevance for the project, e.g., to be referenced in documents. The library is currently not readable by the public (can be changed).
-    * [**openETCS Deliverables**](https://www.zotero.org/groups/openetcs_deliverables): References to openETCS Deliverables. The library is currently not readable by the public (can be changed).
+**New Github Design**
 
-5. Add your login data to the Zotero software to allow a synchronisation with the server:
-![03](https://github.com/openETCS/Dissemination/raw/master/wiki_images/zotero_instructions/03.png)
-![04](https://github.com/openETCS/Dissemination/raw/master/wiki_images/zotero_instructions/04.png)
-<br/><br/>
-Press the synchronisation button for immediate synchonisation (otherwise synchronisation may take a while):
-<br/>
-![05](https://github.com/openETCS/Dissemination/raw/master/wiki_images/zotero_instructions/05.png)
+![Old Github Design](https://github.com/openETCS/Dissemination/raw/master/wiki_images/Glossary_instructions/bld_2013-06-18_Create-Issue-New.Design-Step1_1-0_jw.png)
 
-6. You now can see the openETCS groups in Zotero and add new entries directly or drag existing entries from your local library there:
-![06](https://github.com/openETCS/Dissemination/raw/master/wiki_images/zotero_instructions/06.png)
+![Old Github Design](https://github.com/openETCS/Dissemination/raw/master/wiki_images/Glossary_instructions/bld_2013-06-18_Create-Issue-New.Design-Step2_1-0_jw.png)
 
-### Usage Guidelines
-* Zotero has an excellent **BibTeX exporting functionality** which allows for an easy integration of the publication/reference databases with openETCS documents.
+![Old Github Design](https://github.com/openETCS/Dissemination/raw/master/wiki_images/Glossary_instructions/bld_2013-06-18_Create-Issue-New.Design-Step3_1-0_jw.png)
 
-* Do not upload any files to the Zotero groups as storage space is limited. Please **use links** instead.
+![Old Github Design](https://github.com/openETCS/Dissemination/raw/master/wiki_images/Glossary_instructions/bld_2013-06-18_Create-Issue-New.Design-Step4_1-0_jw.png)
 
-* **Please do not edit or delete any database entries from others**. If there are issues please first use the WP6 mailing list or contact the WP6 lead.
+###Glossary process
+
+The actual glossary work including sorting definitions and preparing the database, is done by all glossary committers and led by the TU-BS (Mrs. Yurdakul). 
+If certain glossary terms have to be discussed during inside the project an issue will be raised together with an official call for participation.
+
+The current glossary is permanently presented under the wiki page [Glossary](https://github.com/openETCS/Dissemination/wiki/Glossary/)
+
+###Glossary outputs
+
+The glossary process creates to kind of outputs
+
+1. Latex glossary file
+For the use in all deliverables a latex file will be created with every change of the glossary. This will be available in the dissemination repository ([Link Latex Glossary](empty))
+
+2. Specific terminology representations
+If specific compilations for some parts of the terminology are needed for deliverables these can be created as graphics or latex files.
 
 ### Please contribute!
 
-We are relying on your contribution to our publication/reference database. We believe that with the Zotero tool this process will be less time consuming for everyone. Thank you very much for your help!
+We are relying on your contribution to the glossary. Through the proposed glossary process, we want to make the contributions as easy as possible for everyone and keep the work open for all opinions. To be successful we need permanent propositions what kind of terms are needed and which sources are useful. Thank you very much for your contributions!
