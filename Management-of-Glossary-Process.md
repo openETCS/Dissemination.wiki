@@ -18,12 +18,14 @@ A)  Term Proposals
    3.  Create a new Issue
    4.  Add the label Glossary
    5.  Use the title „Term Proposal“ Term
-   6.  Use the following template for your Term proposal as a comment 
-	* Term: 
-        * Proposed Definition (if existing):
-        * Indication of Source:
-        * Related Terms:
-        * Additional Comment:
+   6.  Use the following template for your Term proposal as a comment
+
+        Term: 
+        Proposed Definition (if existing):
+        Indication of Source:
+        Related Terms:
+        Additional Comment:
+
    7.  Assigned the issue to: yurdakul
    8.  Submit Issue
 
@@ -34,12 +36,14 @@ B) Definition Proposals
   3.	Create a new Issue
   4.	Add the label Glossary
   5.	Use the title „Definition Proposal“ for Term
-  6.	Use the following template for your Definition proposal as a comment 
-        * Term: 
-        * Proposed Definition:
-        * Indication of Source (for the definition):
-        * Related Terms:
-        * Additional Comment:
+  6.	Use the following template for your Definition proposal as a comment
+
+        Term: 
+        Proposed Definition:
+        Indication of Source (for the definition):
+        Related Terms:
+        Additional Comment:
+
   7.   Assigned the issue to: yurdakul
   8.   Submit Issue
 
@@ -51,14 +55,16 @@ C)  Change Proposals for Terms or Definitions
   4.  Add the label Glossary
   5.  Use the title „Change Proposal“ for Term
   6.  Use the following template for your Change proposal as a comment 
-      * Term:
-      * Changed object (e.g.denomination, definition, source):
-      * Original object (e.g. definition):
-      * Proposed object (e.g. definition):
-      * Indication of Source:
-      * Related terms:
-      * Reason:
-      * Additional Comment:
+
+Term: 
+      Changed object (e.g.denomination, definition, source):
+      Original object (e.g. definition):
+      Proposed object (e.g. definition):
+      Indication of Source:
+      Related terms:
+      Reason:
+      Additional Comment:
+
   7.  Assigned the issue to: yurdakul
   8.  Submit Issue
 
