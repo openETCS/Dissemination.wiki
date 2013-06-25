@@ -2,4 +2,4 @@ The definition process of extracted terms which have to be defined consists of t
 Besides, it will be the possibility to create several definitions by different sources, if there are different varieties which a term belongs to.
 In this way, it is intended to create a glossary before the relation process of terms can begin.
 
-![Process of Term Definition](https://github.com/openETCS/Dissemination/blob/master/wiki_images/Glossary_instructions/Definition%20Process%20of%20Terms.png)
+![Process of Term Definition](https://github.com/openETCS/Dissemination/raw/master/wiki_images/Glossary_instructions/Definition_Process_of_Terms.png)
