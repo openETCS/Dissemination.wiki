@@ -1,4 +1,4 @@
-When publishing in the context of the openETCS project authors should adhere to the following guideline:
+When publishing in the context of the openETCS project authors shall adhere to the following guideline:
 
 1. It must be ensured that the **project**, the **funding authority** and the **grant number** is mentioned in the paper/presentation. The following acknowledgements can be used:
    * **[Germany]** This work was funded by the German Federal Ministry of Education and Research (Grant No. 01IS12021) in the context of the ITEA2 project openETCS.
