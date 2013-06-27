@@ -4,6 +4,7 @@ When publishing in the context of the openETCS project authors shall adhere to t
 
 2. It must be ensured that the **project**, the **funding authority** and the **grant number** is mentioned in the paper/presentation. The following acknowledgements can be used:
    * **[Germany]** This work was funded by the German Federal Ministry of Education and Research (Grant No. 01IS12021) in the context of the ITEA2 project openETCS.
+   * **[Belgium/Brussels region]** This work was funded by the Région de Bruxelles-Capitale / Brussels Hoofdstedelijk Gewest (Grant No. RBC/12 R 11) in the context of the ITEA2 project openETCS.
    * **to be completed**
 
 3. An entry with the details of the publication should be added to the Zotero group **openETCS Publications** by using the Zotero tool or the website [zotero.org](http://www.zotero.org). A how-to regarding the use of Zotero in openETCS is [provided here](https://github.com/openETCS/Dissemination/wiki/Management-of-Publications-and-References-with-Zotero).
