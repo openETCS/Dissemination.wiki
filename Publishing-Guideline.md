@@ -7,7 +7,7 @@ When publishing in the context of the openETCS project authors shall adhere to t
 
 2. Publications potentially affecting project contributions of other partners require explicit approval. A request for approval shall be accompanied with a reasonable deadline (e.g., two weeks). 
 
-3. An entry with the details of the publication should be added to the Zotero group **openETCS Publications** by using the Zotero tool or the website [zotero.org](http://www.zotero.org). A how-to regarding the use of Zotero in openETCS is [provided here](https://github.com/openETCS/Dissemination/wiki/Management-of-Publications-and-References-with-Zotero).
+3. An entry with the details of the publication should be added to the Zotero group **openETCS Publications** by using the Zotero tool or the website [zotero.org](http://www.zotero.org). A how-to regarding the use of Zotero in openETCS is [provided here](https://github.com/openETCS/Dissemination/wiki/Management-of-Publications-and-References-with-Zotero). A link to an official and public webpage where the publication can be obtained/purchased should be included.
 
 4. The final document should be uploaded to GitHub to one of the following directories:
   * To [Dissemination-Management/ProjectPublications](https://github.com/openETCS/dissemination-management/tree/master/ProjectPublications) if legal restrictions apply for publication.
