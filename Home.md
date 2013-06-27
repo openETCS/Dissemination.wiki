@@ -1,5 +1,7 @@
 Important pages in the Dissemination Wiki:
 
+[openETCS Publishing Guideline](https://github.com/openETCS/Dissemination/wiki/Publishing-Guideline)
+
 [Management of Publications and References with Zotero](https://github.com/openETCS/Dissemination/wiki/Management-of-Publications-and-References-with-Zotero)
 
 Exports of the Zotero database in BibTeX format can be found [here](https://github.com/openETCS/Dissemination/tree/master/Reference_Library).
