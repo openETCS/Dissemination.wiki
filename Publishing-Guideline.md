@@ -1,3 +1,5 @@
+**Draft version**
+
 When publishing in the context of the openETCS project authors shall adhere to the following guideline:
 
 1. It must be ensured that the **project**, the **funding authority** and the **grant number** is mentioned in the paper/presentation. The following acknowledgements can be used:
