@@ -5,6 +5,8 @@ When publishing in the context of the openETCS project authors shall adhere to t
 1. It must be ensured that the **project**, the **funding authority** and the **grant number** is mentioned in the paper/presentation. The following acknowledgements can be used:
    * **[Germany]** This work was funded by the German Federal Ministry of Education and Research (Grant No. 01IS12021) in the context of the ITEA2 project openETCS.
    * **[Belgium/Brussels region]** This work was funded by the Région de Bruxelles-Capitale / Brussels Hoofdstedelijk Gewest (Grant No. RBC/12 R 11) in the context of the ITEA2 project openETCS.
+   * **[Belgium/Walloon region]** This work was funded by the Walloon Region (DG06) (Grant No. 6921) in the context of the ITEA2 project openETCS.
+   * **[France]** This work was funded by the “Direction Générale de la compétitivité, de l’industrie et des services” (DGCIS)  (Grant No. 112930309) in the context of the ITEA2 project openETCS.
    * **to be completed**
 
 2. Publications potentially affecting project contributions of other partners require explicit approval. A request for approval shall be accompanied with a reasonable deadline (e.g., two weeks). 
