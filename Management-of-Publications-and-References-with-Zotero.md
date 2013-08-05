@@ -1,5 +1,5 @@
 ### Installation and Account Setup
-1. Install the Zotero **plugin for Firefox** (recommended) or download the **stand-alone version for Windows, Linux or Mac** from [www.zotero.org](www.zotero.org). The steps for installing Zotero are documented on the page. If you do not wish to install Zotero you can also use the web interface. In the following the openETCS-specific setup process is documented based on the Firefox plugin (the process should be analogous for the stand-alone version).
+1. Install the Zotero **plugin for Firefox** (recommended) or download the **stand-alone version for Windows, Linux or Mac** from [www.zotero.org](http://www.zotero.org). The steps for installing Zotero are documented on the page. If you do not wish to install Zotero you can also use the web interface. In the following the openETCS-specific setup process is documented based on the Firefox plugin (the process should be analogous for the stand-alone version).
 
 2. After installation you find a Zotero icon in your status bar:
 ![01](https://github.com/openETCS/Dissemination/raw/master/wiki_images/zotero_instructions/01.png)
