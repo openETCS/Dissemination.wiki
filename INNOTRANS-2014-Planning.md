@@ -36,6 +36,7 @@ __Total time:__ 3:30 h
 
 ### Are you present?
 Please fill out the following Doodle and select the applicable options (please ignore the date for now):
+
 http://doodle.com/kxg4e625rpfm5h6v
 
 If you are willing to give a talk and already know the topic please check out the next section.
