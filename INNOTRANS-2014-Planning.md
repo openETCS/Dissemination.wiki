@@ -48,7 +48,7 @@ Are you interested in giving a talk? Please create a table entry:
 
 Internal Speaker|Topic
 ----|-----
-Name|Xyz
+Stefan Rieger (TWT)|tba
 
 Do you know external speakers that could give a talk? Please create a table entry:
 
