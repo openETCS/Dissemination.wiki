@@ -41,7 +41,7 @@ Please fill out the following Doodle and select the applicable options:
 
 http://doodle.com/ufrueze74nk2gbnt
 
-If you are willing to give a talk? If so, please send an email to the WP6 leader (Stefan Rieger) or create a table entry in the next section.
+__If you are willing to give a talk?__ If so, please send an email to the WP6 leader (Stefan Rieger) or create a table entry in the next section.
 
 ### How to participate
 Are you interested in giving a talk? Please create a table entry:
