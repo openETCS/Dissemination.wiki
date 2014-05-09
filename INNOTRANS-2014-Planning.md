@@ -18,6 +18,8 @@
 
 ### Proposed structure
 
+__Note: The initially proposed structure below is likely to change in the next days due to the rooms and time available.__
+
 Slot|Minutes|Content|Remarks
 ----| ----- | ------- | ------
 1|15|Welcome & Introduction|Klaus-Rüdiger Hase?
@@ -35,11 +37,11 @@ Slot|Minutes|Content|Remarks
 __Total time:__ 3:30 h
 
 ### Are you present?
-Please fill out the following Doodle and select the applicable options (please ignore the date for now):
+Please fill out the following Doodle and select the applicable options:
 
-http://doodle.com/kxg4e625rpfm5h6v
+http://doodle.com/ufrueze74nk2gbnt
 
-If you are willing to give a talk and already know the topic please check out the next section.
+If you are willing to give a talk? If so, please send an email to the WP6 leader (Stefan Rieger) or create a table entry in the next section.
 
 ### How to participate
 Are you interested in giving a talk? Please create a table entry:
