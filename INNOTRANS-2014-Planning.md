@@ -56,7 +56,7 @@ Are you interested in giving a talk? Please create a table entry:
 
 Internal Speaker|Topic
 ----|-----
-Klaus-Rüdiger Hase|Project Introduction/Speakers Corner
+Klaus-Rüdiger Hase (DB)|Project Introduction/Speakers Corner
 Stefan Rieger (TWT)|tba
 
 Do you know external speakers that could give a talk? Please create a table entry:
