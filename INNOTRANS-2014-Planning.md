@@ -5,8 +5,9 @@
 ## openETCS Mid-Term Workshop in Conjunction with Innotrans
 
 ### Facts
-* 1/2 day
-* 6 talks + panel discussion
+* 1h speakers' corner + 2h conference room (reservations not yet confirmed)
+* Variable number of talks, proposition in table below
+* As the conference room will have space for only about 25 persons, we need confirmed registrations. As a first step please fill out the Doodle below.
 * Topics: 
   * Project results
   * Open source business models
@@ -18,23 +19,27 @@
 
 ### Proposed structure
 
-__Note: The initially proposed structure below is likely to change in the next days due to the rooms and time available.__
-
+__Speakers' Corner__
 Slot|Minutes|Content|Remarks
 ----| ----- | ------- | ------
-1|15|Welcome & Introduction|Klaus-Rüdiger Hase?
-2|20|Talk (openETCS, open source)|
-3|20|Talk (openETCS, project results)|
-4|15|Pause + Discussion|
-5|20|Talk (external, open source)|Richard Seibt (OSBF)?
-6|20|Talk (external, security)|
-7|15|Pause + Discussion|
-8|20|Talk (openETCS)|
-9|20|Talk (external)|
-10|15|Pause + Discussion|
-11|30|Panel Discussion|
+1|15|Welcome & Introduction|Klaus-Rüdiger Hase
+2|15|Talk (openETCS, research?)|
+3|15|Talk (openETCS, manufacturer?)|
+4|15|Panel discussion or additional talk|
+__Total time:__ 1 h
 
-__Total time:__ 3:30 h
+__Conference Room__
+Slot|Minutes|Content|Remarks
+----| ----- | ------- | ------
+1|10|Introduction round|
+2|20|Talk (external, open source)|Richard Seibt (OSBF)?
+3|20|Talk (openETCS)|
+4|10|Pause + Discussion|
+5|20|Talk (external, Security)|
+6|15|Talk (external or openETCS)|
+4|10|Pause + Discussion|
+6|15|Talk (openETCS)|
+__Total time:__ 2 h
 
 ### Are you present?
 Please fill out the following Doodle and select the applicable options:
@@ -48,6 +53,7 @@ Are you interested in giving a talk? Please create a table entry:
 
 Internal Speaker|Topic
 ----|-----
+Klaus-Rüdiger Hase|Project Introduction/Speakers Corner
 Stefan Rieger (TWT)|tba
 
 Do you know external speakers that could give a talk? Please create a table entry:
