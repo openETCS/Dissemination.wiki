@@ -6,6 +6,7 @@
 
 ### Facts
 * 1h speakers' corner + 2h conference room (reservations not yet confirmed)
+* Dates and times will be announced (most likely 24th and 25th)
 * Variable number of talks, proposition in table below
 * As the conference room will have space for only about 25 persons, we need confirmed registrations. As a first step please fill out the Doodle below.
 * Topics: 
