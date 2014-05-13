@@ -34,14 +34,14 @@ __Conference Room__
 
 Slot|Minutes|Content|Remarks
 ----| ----- | ------- | ------
-1|10|Introduction round|
-2|20|Talk (external, open source)|Richard Seibt (OSBF)?
-3|20|Talk (openETCS)|
-4|10|Pause + Discussion|
-5|20|Talk (external, Security)|
-6|15|Talk (external or openETCS)|
-4|10|Pause + Discussion|
-6|15|Talk (openETCS)|
+ |10|Introduction round|
+1|20|Talk (external, open source)|Richard Seibt (OSBF)?
+2|20|Talk (openETCS)|
+ |10|Pause + Discussion|
+3|20|Talk (external, Security)|
+4|15|Talk (external or openETCS)|
+ |10|Pause + Discussion|
+5|15|Talk (openETCS)|
 __Total time:__ 2 h
 
 ### Are you present?
