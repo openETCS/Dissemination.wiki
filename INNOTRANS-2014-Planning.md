@@ -20,6 +20,7 @@
 ### Proposed structure
 
 __Speakers' Corner__
+
 Slot|Minutes|Content|Remarks
 ----| ----- | ------- | ------
 1|15|Welcome & Introduction|Klaus-Rüdiger Hase
@@ -29,6 +30,7 @@ Slot|Minutes|Content|Remarks
 __Total time:__ 1 h
 
 __Conference Room__
+
 Slot|Minutes|Content|Remarks
 ----| ----- | ------- | ------
 1|10|Introduction round|
