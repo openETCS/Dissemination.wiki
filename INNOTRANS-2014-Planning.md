@@ -47,7 +47,7 @@ __Total time:__ 2 h
 ### Are you present?
 Please fill out the following Doodle and select the applicable options:
 
-http://doodle.com/ufrueze74nk2gbnt
+https://doodle.com/xhkuppzrtupunsue
 
 __If you are willing to give a talk?__ If so, please send an email to the WP6 leader (Stefan Rieger) or create a table entry in the next section.
 
