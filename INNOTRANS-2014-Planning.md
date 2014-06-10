@@ -24,10 +24,10 @@ __Speakers' Corner__
 
 Slot|Minutes|Content|Remarks
 ----| ----- | ------- | ------
-1|15|Welcome & Introduction|Klaus-Rüdiger Hase
-2|15|Talk (openETCS, research?)|
-3|15|Talk (openETCS, manufacturer?)|
-4|15|Panel discussion or additional talk|
+1|30| "openETCS: An Idea becomes Reality;
+ Open Source Software for the European Train Control System" |Klaus-Rüdiger Hase
+2|15|Talk (openETCS, research/manufacturer?)|
+3|15|Panel discussion or additional talk|
 __Total time:__ 1 h
 
 __Conference Room__
