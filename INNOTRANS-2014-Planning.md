@@ -58,6 +58,7 @@ Internal Speaker|Topic
 Klaus-Rüdiger Hase (DB)|Project Introduction/Speakers Corner
 Stefan Rieger (TWT)|tba
 Bernd Hekele (DB)/Stefan Rieger (TWT)|openETCS Modelling Approach
+Nicolas Breton (Systerel)|Verifying Scade models based on SMT solving
 Do you know external speakers that could give a talk? Please create a table entry:
 
 External Speaker|Topic
