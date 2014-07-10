@@ -56,7 +56,6 @@ Are you interested in giving a talk? Please create a table entry:
 Internal Speaker|Topic
 ----|-----
 Klaus-Rüdiger Hase (DB)|Project Introduction/Speakers Corner
-Stefan Rieger (TWT)|tba
 Bernd Hekele (DB)/Stefan Rieger (TWT)|openETCS Modelling Approach
 Nicolas Breton (Systerel)|Verifying Scade models based on SMT solving
 Frédérique Vallée (ALL4TEC)|Safety Architect and its integration with Scade
