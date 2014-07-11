@@ -57,7 +57,7 @@ Internal Speaker|Topic
 ----|-----
 Klaus-Rüdiger Hase (DB)|Project Introduction/Speakers Corner
 Bernd Hekele (DB)/Stefan Rieger (TWT)|openETCS Modelling Approach
-Nicolas Breton (Systerel)|Verifying Scade models based on SMT solving
+Nicolas Breton (Systerel)|Verifying Scade models based on SAT solving
 Frédérique Vallée (ALL4TEC)|Safety Architect and its integration with Scade
 Uni Bremen|openETCS Test Model/RT-Tester
 Do you know external speakers that could give a talk? Please create a table entry:
