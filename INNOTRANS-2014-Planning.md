@@ -20,13 +20,13 @@
 
 ### Proposed structure
 
-__Speakers' Corner__
+__Speakers' Corner, Wednesday 24th September, 13:30-14:30__
 
 Slot|Minutes|Content|Remarks
 ----| ----- | ------- | ------
-1|30| "openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System" |Klaus-Rüdiger Hase
-2|15|Talk (openETCS, research/manufacturer?)|
-3|15|Panel discussion or additional talk|
+13:30|30| "openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System" |Klaus-Rüdiger Hase
+14:00|15|Talk (openETCS, research/manufacturer?)|
+14:15|15|Panel discussion or additional talk|
 __Total time:__ 1 h
 
 __Conference Room__
