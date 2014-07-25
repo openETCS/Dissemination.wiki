@@ -2,9 +2,10 @@
 * __Berlin, 23th-26th September 2014__
 * World's largest trade-fair in the rail sector
 * Organise the openETCS mid-term workshop in conjunction with it
-* **Important update (18/07/2014): DB will probably not present openETCS at InnoTrans and not be able to support organisation. This may lead to significant changes in planning.**
 
 ## Current State (as of 25/07/2014)
+**DB will probably not present openETCS at InnoTrans and not be able to support organisation. This may lead to significant changes in planning.**
+
 **Speakers' Corner Session**
 * Klaus-Rüdiger Hase cannot give his talk
 * Railway expert (from railway industry) needed for introduction (Jos Holtzer? Waiting for confirmation)
