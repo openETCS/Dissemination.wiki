@@ -6,13 +6,13 @@
 ## Current State (as of 25/07/2014)
 **DB will probably not present openETCS at InnoTrans and not be able to support organisation. This may lead to significant changes in planning.**
 
-**Speakers' Corner Session**
+**Speakers' Corner Session (Wednesday 24th September, 13:30-14:30)**
 * Klaus-Rüdiger Hase cannot give his talk
 * Railway expert (from railway industry) needed for introduction (Jos Holtzer? Waiting for confirmation)
 * "High-level" presentation to general audience
 * Cost: 1800 EUR (to be shared)
 
-**openETCS Mid-Term Workshop**
+**openETCS Mid-Term Workshop (Conference room to be booked)**
 * Only worthwile if we can attract external people, otherwise we may do this in a different context
 * Talk from railway company or manufacturer would help
 * Invitations to be send out by partners (preferably well-known in railway sector)
