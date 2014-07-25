@@ -4,7 +4,7 @@
 * Organise the openETCS mid-term workshop in conjunction with it
 
 ## Current State (as of 25/07/2014)
-**DB will probably not present openETCS at InnoTrans and not be able to support organisation. This may lead to significant changes in planning.**
+**DB will most likely not present openETCS at InnoTrans and not be able to support organisation. This may lead to significant changes in planning.**
 
 **Speakers' Corner Session (Wednesday 24th September, 13:30-14:30)**
 * Klaus-Rüdiger Hase cannot give his talk
@@ -51,6 +51,6 @@ Internal Speaker|Topic
 Stefan Rieger (TWT)|openETCS Modelling Approach
 Nicolas Breton (Systerel)|Verifying Scade models based on SAT solving
 Frédérique Vallée (ALL4TEC)|Safety Architect and its integration with Scade
-Jan Welte|V&V or "Agile meets safety"
+Jan Welte (TUBS)|V&V or "Agile meets safety"
 Ana Cavalli - Huu-Nghia Nguyen (Institut Mines-Telecom) | Modeling and testing of the ETCS system
 Alexander Nitsch (URO)| Breaking Curve Modelling
