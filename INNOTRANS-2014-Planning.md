@@ -12,12 +12,12 @@
 * "High-level" presentation to general audience
 * Cost: 1800 EUR (to be shared)
 
-**openETCS Mid-Term Workshop (Conference room to be booked)**
+**openETCS Mid-Term Workshop (conference room to be booked)**
 * Only worthwile if we can attract external people, otherwise we may do this in a different context
 * Talk from railway company or manufacturer would help
 * Invitations to be send out by partners (preferably well-known in railway sector)
 * Conference room for about 25 persons
-* Fraunhofer is willing to organise a room for us
+* Fraunhofer is willing to organise a room for us (can only be done by exhibitors)
 * Cost: 700 EUR (to be shared)
 
 **General remarks**
