@@ -24,6 +24,7 @@
 * Fraunhofer Fokus: Presentation of openETCS work, project flyers, logo
 * ERSA: Waiting for feedback
 * DB: No activities
+* DLR: No activities
 * Siemens: No activities
 * Alstom: No activities
 * Systerel: No activities
