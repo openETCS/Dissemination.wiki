@@ -51,6 +51,6 @@ Internal Speaker|Topic
 Stefan Rieger (TWT)|openETCS Modelling Approach
 Nicolas Breton (Systerel)|Verifying Scade models based on SAT solving
 Frédérique Vallée (ALL4TEC)|Safety Architect and its integration with Scade
-(Jan Welte)|(V&V or "Agile meets safety")
+Jan Welte|V&V or "Agile meets safety"
 Ana Cavalli - Huu-Nghia Nguyen (Institut Mines-Telecom) | Modeling and testing of the ETCS system
 Alexander Nitsch (URO)| Breaking Curve Modelling
