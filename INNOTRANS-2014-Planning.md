@@ -21,12 +21,12 @@
 * Cost: 700 EUR (to be shared)
 
 **Booths of partners**
-Fraunhofer Fokus: Presentation of openETCS work, project flyers, logo
-ERSA: Waiting for feedback
-DB: No activities
-Siemens: No activities
-Alstom: No activities
-Systerel: No activities
+* Fraunhofer Fokus: Presentation of openETCS work, project flyers, logo
+* ERSA: Waiting for feedback
+* DB: No activities
+* Siemens: No activities
+* Alstom: No activities
+* Systerel: No activities
 
 **General remarks**
 * No manufacturer willing/able to participate
