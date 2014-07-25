@@ -1,48 +1,31 @@
+## openETCS @ InnoTrans 2014
 * __Berlin, 23th-26th September 2014__
 * World's largest trade-fair in the rail sector
 * Organise the openETCS mid-term workshop in conjunction with it
 * **Important update (18/07/2014): DB will probably not present openETCS at InnoTrans and not be able to support organisation. This may lead to significant changes in planning.**
 
-## openETCS Mid-Term Workshop in Conjunction with Innotrans
+## Current State (as of 25/07/2014)
+**Speakers' Corner Session**
+* Klaus-Rüdiger Hase cannot give his talk
+* Railway expert (from railway industry) needed for introduction (Jos Holtzer? Waiting for confirmation)
+* "High-level" presentation to general audience
+* Cost: 1800 EUR (to be shared)
 
-### Facts
-* 1h speakers' corner + 2h conference room (reservations not yet confirmed)
-* Dates and times will be announced (most likely 24th and 25th)
-* Variable number of talks, proposition in table below
-* As the conference room will have space for only about 25 persons, we need confirmed registrations. As a first step please fill out the Doodle below.
-* Topics: 
-  * Project results
-  * Open source business models
-  * Security
-* Possible speakers
-  * Project partners
-  * Representatives of related projects (e.g., Polarsys, CRYSTAL)
-  * External organisations (e.g., Thales?)
+**openETCS Mid-Term Workshop**
+* Only worthwile if we can attract external people, otherwise we may do this in a different context
+* Talk from railway company or manufacturer would help
+* Invitations to be send out by partners (preferably well-known in railway sector)
+* Conference room for about 25 persons
+* Fraunhofer is willing to organise a room for us
+* Cost: 700 EUR (to be shared)
 
-### Proposed structure
+**General remarks**
+* No manufacturer willing/able to participate
+* So far, we have 6 potential speakers
+* We could also drop one of the activities (Speakers' Corner or Workshop) and focus on the other.
 
-__Speakers' Corner, Wednesday 24th September, 13:30-14:30__
 
-Slot|Minutes|Content|Remarks
-----| ----- | ------- | ------
-13:30|30| "openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System" |Klaus-Rüdiger Hase
-14:00|15|Talk (openETCS, research/manufacturer?)|
-14:15|15|Panel discussion or additional talk|
-__Total time:__ 1 h
 
-__Conference Room__
-
-Slot|Minutes|Content|Remarks
-----| ----- | ------- | ------
- |10|Introduction round|
-1|20|Talk (external, open source)|Richard Seibt (OSBF)?
-2|20|Talk (openETCS)|
- |10|Pause + Discussion|
-3|20|Talk (external, Security)|
-4|15|Talk (external or openETCS)|
- |10|Pause + Discussion|
-5|15|Talk (openETCS)|
-__Total time:__ 2 h
 
 ### Are you present?
 Please fill out the following Doodle and select the applicable options:
