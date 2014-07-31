@@ -49,6 +49,8 @@ Are you interested in giving a talk? Please create a table entry:
 
 Internal Speaker|Topic
 ----|-----
+Jos Holtzer (NS)|tba
+Klaus-Rüdiger Hase (DB)|openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System
 Stefan Rieger (TWT)|openETCS Modelling Approach
 Nicolas Breton (Systerel)|Verifying Scade models based on SAT solving
 Frédérique Vallée (ALL4TEC)|Safety Architect and its integration with Scade
