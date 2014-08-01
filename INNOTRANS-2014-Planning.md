@@ -1,24 +1,22 @@
 ## openETCS @ InnoTrans 2014
 * __Berlin, 23th-26th September 2014__
 * World's largest trade-fair in the rail sector
-* Organise the openETCS mid-term workshop in conjunction with it
+* Organise the openETCS mid-term workshop in conjunction with it (**this may not work, see below**)
 
-## Current State (as of 25/07/2014)
-**DB will most likely not present openETCS at InnoTrans and not be able to support organisation. This may lead to significant changes in planning.**
+## Current State (as of 01/08/2014)
+**DB will likely not be able to present openETCS at their both. Their support in organisational matters is limited as well.**
 
 **Speakers' Corner Session (Wednesday 24th September, 13:30-14:30)**
-* Klaus-Rüdiger Hase cannot give his talk
-* Railway expert (from railway industry) needed for introduction (Jos Holtzer? Waiting for confirmation)
+* Talks by Jos Holtzer and Klaus-Rüdiger Hase
 * "High-level" presentation to general audience
+* 1-2 more talks possible, to be decided
 * Cost: 1800 EUR (to be shared)
 
-**openETCS Mid-Term Workshop (conference room to be booked)**
+**openETCS Mid-Term Workshop**
+* **Update 01/08/14: Conference room not available / possibly canceled**
 * Only worthwile if we can attract external people, otherwise we may do this in a different context
 * Talk from railway company or manufacturer would help
 * Invitations to be send out by partners (preferably well-known in railway sector)
-* Conference room for about 25 persons
-* Fraunhofer is willing to organise a room for us (can only be done by exhibitors)
-* Cost: 700 EUR (to be shared)
 
 **Booths of partners**
 * Fraunhofer Fokus: Presentation of openETCS work, project flyers, logo
@@ -44,10 +42,9 @@ https://doodle.com/xhkuppzrtupunsue
 
 __If you are willing to give a talk?__ If so, please send an email to the WP6 leader (Stefan Rieger) or create a table entry in the next section.
 
-### How to participate
-Are you interested in giving a talk? Please create a table entry:
+### Potential Internal Speakers
 
-Internal Speaker|Topic
+Speaker|Topic
 ----|-----
 Jos Holtzer (NS)|tba
 Klaus-Rüdiger Hase (DB)|openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System
