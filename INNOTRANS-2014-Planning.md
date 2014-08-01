@@ -4,7 +4,7 @@
 * Organise the openETCS mid-term workshop in conjunction with it (**this may not work, see below**)
 
 ## Current State (as of 01/08/2014)
-**DB will likely not be able to present openETCS at their both. Their support in organisational matters is limited as well.**
+DB will likely not be able to present openETCS at their both. Their support in organisational matters is limited as well.
 
 **Speakers' Corner Session (Wednesday 24th September, 13:30-14:30)**
 * Talks by Jos Holtzer and Klaus-Rüdiger Hase
