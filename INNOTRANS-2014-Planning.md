@@ -3,7 +3,7 @@
 * World's largest trade-fair in the rail sector
 * Organise the openETCS mid-term workshop in conjunction with it (**this may not work, see below**)
 
-## Current State (as of 01/08/2014)
+## Current State (as of 08/08/2014)
 DB will likely not be able to present openETCS at their both. Their support in organisational matters is limited as well.
 
 **Speakers' Corner Session (Wednesday 24th September, 13:30-14:30)**
@@ -13,10 +13,8 @@ DB will likely not be able to present openETCS at their both. Their support in o
 * Cost: 1800 EUR (to be shared)
 
 **openETCS Mid-Term Workshop**
-* **Update 01/08/14: Conference room not available / possibly canceled**
-* Only worthwile if we can attract external people, otherwise we may do this in a different context
-* Talk from railway company or manufacturer would help
-* Invitations to be send out by partners (preferably well-known in railway sector)
+* Expected to take place on Wednesday 24th September, 16:00-18:00
+* Program will be announced
 
 **Booths of partners**
 * Fraunhofer Fokus: Presentation of openETCS work, project flyers, logo
@@ -32,9 +30,6 @@ DB will likely not be able to present openETCS at their both. Their support in o
 * So far, we have 6 potential speakers
 * We could also drop one of the activities (Speakers' Corner or Workshop) and focus on the other.
 
-
-
-
 ### Are you present?
 Please fill out the following Doodle and select the applicable options:
 
@@ -46,9 +41,9 @@ __If you are willing to give a talk?__ If so, please send an email to the WP6 le
 
 Speaker|Topic
 ----|-----
-Jos Holtzer (NS)|tba
+Jos Holtzer (NS)|Catapulting the railway industry into the 21st century
 Klaus-Rüdiger Hase (DB)|openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System
-Stefan Rieger (TWT)|openETCS Modelling Approach
+Stefan Rieger (TWT)|Improving Interoperability by Formal Models and Open Source
 Nicolas Breton (Systerel)|Verifying Scade models based on SAT solving
 Frédérique Vallée (ALL4TEC)|Safety Architect and its integration with Scade
 Jan Welte (TUBS)|V&V or "Agile meets safety"
