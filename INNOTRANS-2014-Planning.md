@@ -13,7 +13,7 @@
 |13:30|Jos Holtzer|NS|Catapulting the Railway Industry into the 21st Century|
 |13:45|Klaus-Rüdiger Hase|DB|openETCS: An Idea becomes Reality, Open Source Software for the European Train Control System|
 |14:00|Ralph Müller|Eclipse|tba|
-|14:15|Stefan Rieger|TWT|Improving Interoperability with Formal Models and Open Source|
+|14:15|Stefan Rieger|TWT|Towards Interoperable Standards with Formal Models and Open Source|
 
 ### openETCS Mid-Term Workshop
 * Expected to take place on Wednesday 24th September, 16:00-18:00
