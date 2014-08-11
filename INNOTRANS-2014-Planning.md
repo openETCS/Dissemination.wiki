@@ -25,7 +25,7 @@
 |16:20|Jan Welte|TUBS|Agile Methods meet Safety|
 |16:40|Alexander Nitsch|URO|Towards a Model-based Design for ETCS Speed and Distance Monitoring|
 |17:00|Nicolas Breton|Systerel|Verifying SCADE models based on SAT solving|
-|17:20|Ana Cavalli / Huu-Nghia Ngyen|IT Sud Paris|Modeling and testing the ETCS system **NOT CONFIRMED**|
+|17:20|Huu-Nghia Ngyen|IT Sud Paris|On Modeling and Testing Components of the ETCS|
 |17:40|Frederique Valée|ALL4TEC|Model Based Safety Analysis with the Safety Architect Approach|
 
 ### Booths of partners
