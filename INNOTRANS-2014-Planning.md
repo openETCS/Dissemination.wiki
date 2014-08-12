@@ -30,7 +30,7 @@
 
 ### Booths of partners
 * Fraunhofer Fokus: Presentation of openETCS work, project flyers, logo
-* ERSA: Waiting for feedback
+* ERSA: Presentation of openETCS work, poster
 * DB: No activities
 * DLR: No activities
 * Siemens: No activities
