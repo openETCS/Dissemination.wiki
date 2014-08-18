@@ -30,5 +30,5 @@
 |17:40|Frederique Valée|ALL4TEC|Model Based Safety Analysis with the Safety Architect Approach|
 
 ### Booths of partners
-* Fraunhofer Fokus (Hall 23B, Booth 206): Verification and validation of openETCS - Approach on proving functional correctness
-* ERSA (Hall 11.2, Booth 110): ERTMS/ETCS simulator and test bench
+* **Fraunhofer Fokus** (Hall 23B, Booth 206): Verification and validation of openETCS - Approach on proving functional correctness
+* **ERSA** (Hall 11.2, Booth 110): ERTMS/ETCS simulator and test bench
