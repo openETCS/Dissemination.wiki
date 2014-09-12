@@ -6,6 +6,9 @@
 ## Invitation Flyer
 The final version of the invitation flyer is available [here](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) 
 
+## Poster
+We at TWT are currently working on a poster which can be displayed at the booth of partners. ERSA has expressed their interest. It will be based on the Flyer above but not list the program.
+
 ## Organisation
 
 ### Speakers' Corner Session 
