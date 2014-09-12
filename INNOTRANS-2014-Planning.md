@@ -3,6 +3,9 @@
 * World's largest trade-fair in the rail sector
 * Organise the openETCS mid-term workshop in conjunction with it
 
+## Invitation Flyer
+The final version of the invitation flyer is available [here](https://github.com/openETCS/Dissemination/blob/master/InnoTrans%202014/InvitationFlyer.pdf?raw=true) 
+
 ## Organisation
 
 ### Speakers' Corner Session 
