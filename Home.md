@@ -1,6 +1,6 @@
 Important pages in the Dissemination Wiki:
 
-[INNOTRANS 2014 Planning](https://github.com/openETCS/Dissemination/wiki/INNOTRANS-2014-Planning)
+[ITEA/ARTEMIS Co-Summit 2015](https://github.com/openETCS/Dissemination/wiki/ITEA-ARTEMIS-Co-Summit-2015)
 
 [openETCS Publishing Guideline](https://github.com/openETCS/Dissemination/wiki/Publishing-Guideline)
 
