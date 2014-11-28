@@ -1,6 +1,6 @@
 Important pages in the Dissemination Wiki:
 
-[ITEA/ARTEMIS Co-Summit 2015](https://github.com/openETCS/Dissemination/wiki/ITEA-ARTEMIS-Co-Summit-2015)
+[**ITEA/ARTEMIS Co-Summit 2015**](https://github.com/openETCS/Dissemination/wiki/ITEA-ARTEMIS-Co-Summit-2015)
 
 [openETCS Publishing Guideline](https://github.com/openETCS/Dissemination/wiki/Publishing-Guideline)
 
