@@ -15,3 +15,10 @@ There will be an openETCS booth for presenting project results and posters. **We
 If you are present in Berlin and would like to support the openETCS team please fill out the following poll:
 
 http://doodle.com/4wwcndmadvg8vtu3
+
+## Presentations / Demonstrators
+
+Potential demonstrators include:
+- WP7 Toolchain (presenter to be decided)
+- Eclipse Safety Framework (ALL4TEC)
+- Breaking Curves Model (University of Rostock)
