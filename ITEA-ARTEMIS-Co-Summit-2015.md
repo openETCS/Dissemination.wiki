@@ -18,7 +18,7 @@ http://doodle.com/4wwcndmadvg8vtu3
 
 ## Presentations / Demonstrators
 
-Potential demonstrators include:
+Potential demonstrators include (to be confirmed):
 - WP7 Toolchain (presenter to be decided)
 - Eclipse Safety Framework (ALL4TEC)
 - Breaking Curves Model (University of Rostock)
