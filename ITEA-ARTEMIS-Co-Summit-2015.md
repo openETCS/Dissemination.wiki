@@ -22,4 +22,4 @@ Potential demonstrators include (to be confirmed):
 - WP7 Toolchain (presenter to be decided)
 - Eclipse Safety Framework (ALL4TEC)
 - Breaking Curves Model (University of Rostock)
-- WP3 Model with linked demonstrator? (Alstom, ERSA?)
+- WP3 Model? (Alstom?)
