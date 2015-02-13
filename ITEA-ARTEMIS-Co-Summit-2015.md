@@ -20,9 +20,9 @@ http://doodle.com/4wwcndmadvg8vtu3
 
 Confirmed demonstrators:
 - Model train simulating breaking curves (University of Rostock), size: 1-1.5 m
-- WP3 Model (Jakob Gärtner)
 
 Unconfirmed demonstrators:
+- WP3 Model (no responsible defined yet)
 - WP7 Toolchain (presenter to be decided)
 - Eclipse Safety Framework (ALL4TEC)
 
