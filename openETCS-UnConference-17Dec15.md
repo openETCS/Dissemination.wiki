@@ -12,7 +12,7 @@ http://doodle.com/poll/v4i4ksgvs5iy7y7m
 
 If you are interested to contribute one way or the other, then please utilize our Wiki on or openETCS@GitHub repository:
 
-
+https://github.com/openETCS/Dissemination/wiki/openETCS-UnConference-17Dec15
 
 Mit freundlichen Grüßen / Kind regards,
 
